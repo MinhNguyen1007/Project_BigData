@@ -1,0 +1,43 @@
+# Python byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.env
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Ignore Jupyter notebooks outputs if you don't want to track them
+# (uncomment if you want to ignore all .ipynb files)
+# *.ipynb
+
+# Data and output folders (adjust if you want to keep some files)
+data/
+figures/
+
+# Binary / large files
+*.npy
+*.npz
+*.h5
+
+# Packaging / build
+dist/
+build/
+*.egg-info/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git LFS will be used for large assets if configured
+.gitattributes
